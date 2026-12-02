@@ -14,11 +14,11 @@ x install rio
 
 ## Code insight
 
-Total: **200,528** lines of code across **499** files in the top 5 languages.
+Total: **200,542** lines of code across **499** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 180,634 | 15,192 | 22,244 | 464 |
+| Rust | 180,648 | 15,204 | 22,245 | 464 |
 | Svg | 14,227 | 0 | 0 | 2 |
 | Toml | 1,210 | 99 | 95 | 19 |
 | Python | 599 | 42 | 81 | 2 |
@@ -38,22 +38,22 @@ Total: **200,528** lines of code across **499** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,782 · **Forks**: 401 · **Open issues**: 1,125 · **Contributors**: 145
+- **Stars**: 7,787 · **Forks**: 398 · **Open issues**: 1,126 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 609 · **Open PRs**: 115 · **Closed issues**: 882 · **Open issues**: 243 · **Commits**: 4775
+- **Releases**: 147 · **Merged PRs**: 610 · **Open PRs**: 114 · **Closed issues**: 882 · **Open issues**: 244 · **Commits**: 4776
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 64 | 28 | 8 | 16 | 69 |
-| last60d | 2026-10-02 | 5 | 77 | 38 | 8 | 32 | 82 |
-| 90d | 2026-09-02 | 6 | 82 | 44 | 12 | 53 | 90 |
-| last180d | 2026-06-04 | 36 | 168 | 82 | 53 | 97 | 502 |
-| 360d | 2025-12-06 | 55 | 210 | 106 | 159 | 146 | 1029 |
-| last720d | 2024-12-11 | 89 | 377 | 114 | 396 | 201 | 1977 |
+| 30d | 2026-11-02 | 4 | 65 | 25 | 7 | 16 | 70 |
+| last60d | 2026-10-03 | 5 | 77 | 36 | 8 | 33 | 83 |
+| 90d | 2026-09-03 | 6 | 83 | 44 | 12 | 54 | 91 |
+| last180d | 2026-06-05 | 36 | 169 | 81 | 53 | 98 | 503 |
+| 360d | 2025-12-07 | 55 | 211 | 105 | 159 | 147 | 1030 |
+| last720d | 2024-12-12 | 89 | 378 | 113 | 396 | 202 | 1978 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for rio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:44:49Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:46:54Z._
