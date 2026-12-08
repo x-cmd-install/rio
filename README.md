@@ -38,22 +38,22 @@ Total: **200,542** lines of code across **499** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,802 · **Forks**: 400 · **Open issues**: 1,126 · **Contributors**: 145
+- **Stars**: 7,808 · **Forks**: 399 · **Open issues**: 1,130 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 610 · **Open PRs**: 117 · **Closed issues**: 882 · **Open issues**: 244 · **Commits**: 4776
+- **Releases**: 147 · **Merged PRs**: 610 · **Open PRs**: 119 · **Closed issues**: 882 · **Open issues**: 248 · **Commits**: 4776
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 4 | 63 | 25 | 6 | 15 | 70 |
-| last60d | 2026-10-07 | 5 | 77 | 39 | 8 | 30 | 83 |
-| 90d | 2026-09-07 | 6 | 80 | 46 | 12 | 52 | 91 |
-| last180d | 2026-06-09 | 35 | 167 | 84 | 52 | 97 | 503 |
-| 360d | 2025-12-11 | 55 | 211 | 108 | 158 | 147 | 1030 |
-| last720d | 2024-12-16 | 89 | 377 | 116 | 395 | 202 | 1977 |
+| 30d | 2026-11-08 | 4 | 60 | 26 | 4 | 17 | 65 |
+| last60d | 2026-10-09 | 5 | 77 | 41 | 8 | 34 | 83 |
+| 90d | 2026-09-09 | 6 | 80 | 48 | 12 | 55 | 90 |
+| last180d | 2026-06-11 | 34 | 167 | 86 | 48 | 99 | 483 |
+| 360d | 2025-12-13 | 55 | 211 | 110 | 157 | 151 | 1004 |
+| last720d | 2024-12-18 | 89 | 376 | 118 | 394 | 206 | 1975 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for rio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:39:36Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:03:37Z._
