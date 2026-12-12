@@ -14,11 +14,11 @@ x install rio
 
 ## Code insight
 
-Total: **200,548** lines of code across **499** files in the top 5 languages.
+Total: **201,343** lines of code across **500** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 180,654 | 15,204 | 22,247 | 464 |
+| Rust | 181,449 | 15,216 | 22,324 | 465 |
 | Svg | 14,227 | 0 | 0 | 2 |
 | Toml | 1,210 | 99 | 95 | 19 |
 | Python | 599 | 42 | 81 | 2 |
@@ -33,27 +33,27 @@ Total: **200,548** lines of code across **499** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-11-15)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 7,819 · **Forks**: 400 · **Open issues**: 1,131 · **Contributors**: 146
+- **Stars**: 7,821 · **Forks**: 400 · **Open issues**: 1,131 · **Contributors**: 145
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 611 · **Open PRs**: 119 · **Closed issues**: 881 · **Open issues**: 250 · **Commits**: 4777
+- **Releases**: 147 · **Merged PRs**: 612 · **Open PRs**: 118 · **Closed issues**: 882 · **Open issues**: 249 · **Commits**: 4778
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 61 | 25 | 4 | 19 | 66 |
-| last60d | 2026-10-12 | 5 | 78 | 38 | 8 | 33 | 84 |
-| 90d | 2026-09-12 | 6 | 80 | 47 | 11 | 57 | 91 |
-| last180d | 2026-06-14 | 34 | 167 | 86 | 48 | 100 | 484 |
-| 360d | 2025-12-16 | 55 | 210 | 110 | 156 | 153 | 1005 |
-| last720d | 2024-12-21 | 89 | 376 | 118 | 394 | 206 | 1973 |
+| 30d | 2026-11-12 | 4 | 62 | 24 | 5 | 17 | 67 |
+| last60d | 2026-10-13 | 5 | 79 | 36 | 9 | 32 | 85 |
+| 90d | 2026-09-13 | 6 | 81 | 46 | 11 | 55 | 92 |
+| last180d | 2026-06-15 | 34 | 168 | 85 | 49 | 99 | 485 |
+| 360d | 2025-12-17 | 55 | 211 | 109 | 156 | 152 | 1006 |
+| last720d | 2024-12-22 | 89 | 376 | 117 | 394 | 205 | 1974 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for rio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:23:45Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:44:27Z._
