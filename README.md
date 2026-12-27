@@ -14,13 +14,13 @@ x install rio
 
 ## Code insight
 
-Total: **208,661** lines of code across **507** files in the top 5 languages.
+Total: **215,913** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 188,749 | 15,648 | 22,851 | 472 |
+| Rust | 196,000 | 16,178 | 23,560 | 476 |
 | Svg | 14,227 | 0 | 0 | 2 |
-| Toml | 1,210 | 99 | 97 | 19 |
+| Toml | 1,211 | 100 | 97 | 19 |
 | Python | 599 | 42 | 81 | 2 |
 | Glsl | 555 | 240 | 101 | 12 |
 
@@ -32,52 +32,49 @@ Total: **208,661** lines of code across **507** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `nightly` (2026-11-15)
-- **Last commit**: 2026-12-23
-- **Assets in release**: 19
+- **Latest**: `v0.6.0` (2026-12-26)
+- **Last commit**: 2026-12-26
+- **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 7,848 · **Forks**: 408 · **Open issues**: 1,148 · **Contributors**: 146
+- **Stars**: 7,855 · **Forks**: 410 · **Open issues**: 1,149 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 620 · **Open PRs**: 128 · **Closed issues**: 883 · **Open issues**: 265 · **Commits**: 4787
+- **Releases**: 148 · **Merged PRs**: 630 · **Open PRs**: 124 · **Closed issues**: 886 · **Open issues**: 263 · **Commits**: 4799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 12 | 22 | 0 | 25 | 16 |
-| last60d | 2026-10-26 | 5 | 84 | 43 | 9 | 41 | 93 |
-| 90d | 2026-09-26 | 5 | 88 | 52 | 9 | 56 | 96 |
-| last180d | 2026-06-28 | 34 | 171 | 87 | 44 | 113 | 485 |
-| 360d | 2025-12-30 | 54 | 214 | 118 | 150 | 165 | 1000 |
-| last720d | 2025-01-04 | 89 | 382 | 127 | 386 | 220 | 1951 |
+| 30d | 2026-11-27 | 1 | 19 | 20 | 3 | 22 | 28 |
+| last60d | 2026-10-28 | 6 | 94 | 39 | 12 | 38 | 105 |
+| 90d | 2026-09-28 | 6 | 98 | 48 | 12 | 52 | 108 |
+| last180d | 2026-06-30 | 35 | 181 | 81 | 47 | 111 | 497 |
+| 360d | 2026-01-01 | 55 | 224 | 114 | 150 | 163 | 1012 |
+| last720d | 2025-01-06 | 90 | 391 | 123 | 384 | 218 | 1960 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/raphamorim/rio/releases/download/v0.5.32/checksums.txt) | 1.4 KiB | `other` |
-| [librio.a](https://github.com/raphamorim/rio/releases/download/v0.5.32/librio.a) | 33.4 MiB | `other` |
-| [librio.h](https://github.com/raphamorim/rio/releases/download/v0.5.32/librio.h) | 23.3 KiB | `other` |
-| [rio-installer-aarch64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio-installer-aarch64.msi) | 9.0 MiB | `other` |
-| [rio-installer-x86_64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio-installer-x86_64.msi) | 10.2 MiB | `other` |
-| [rio-portable-aarch64.exe](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio-portable-aarch64.exe) | 21.2 MiB | `other` |
-| [rio-portable-aarch64.zip](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio-portable-aarch64.zip) | 10.6 MiB | `other` |
-| [rio-portable-x86_64.exe](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio-portable-x86_64.exe) | 23.5 MiB | `other` |
-| [rio-portable-x86_64.zip](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio-portable-x86_64.zip) | 11.6 MiB | `other` |
-| [rio.dmg](https://github.com/raphamorim/rio/releases/download/v0.5.32/rio.dmg) | 17.1 MiB | `other` |
-| [RioKit.xcframework.zip](https://github.com/raphamorim/rio/releases/download/v0.5.32/RioKit.xcframework.zip) | 11.9 MiB | `other` |
-| [rioterm-0.5.32-1.aarch64_wayland.rpm](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm-0.5.32-1.aarch64_wayland.rpm) | 13.4 MiB | `other` |
-| [rioterm-0.5.32-1.aarch64_x11.rpm](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm-0.5.32-1.aarch64_x11.rpm) | 10.7 MiB | `other` |
-| [rioterm-0.5.32-1.x86_64_wayland.rpm](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm-0.5.32-1.x86_64_wayland.rpm) | 11.3 MiB | `other` |
-| [rioterm-0.5.32-1.x86_64_x11.rpm](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm-0.5.32-1.x86_64_x11.rpm) | 11.2 MiB | `other` |
-| [rioterm_0.5.32_amd64_wayland.deb](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm_0.5.32_amd64_wayland.deb) | 10.8 MiB | `other` |
-| [rioterm_0.5.32_amd64_x11.deb](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm_0.5.32_amd64_x11.deb) | 10.7 MiB | `other` |
-| [rioterm_0.5.32_arm64_wayland.deb](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm_0.5.32_arm64_wayland.deb) | 13.0 MiB | `other` |
-| [rioterm_0.5.32_arm64_x11.deb](https://github.com/raphamorim/rio/releases/download/v0.5.32/rioterm_0.5.32_arm64_x11.deb) | 10.3 MiB | `other` |
+| [checksums.txt](https://github.com/raphamorim/rio/releases/download/v0.6.0/checksums.txt) | 1.4 KiB | `other` |
+| [rio-installer-aarch64.msi](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-installer-aarch64.msi) | 9.2 MiB | `other` |
+| [rio-installer-x86_64.msi](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-installer-x86_64.msi) | 10.4 MiB | `other` |
+| [rio-portable-aarch64.exe](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-portable-aarch64.exe) | 21.5 MiB | `other` |
+| [rio-portable-aarch64.zip](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-portable-aarch64.zip) | 10.9 MiB | `other` |
+| [rio-portable-x86_64.exe](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-portable-x86_64.exe) | 24.1 MiB | `other` |
+| [rio-portable-x86_64.zip](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio-portable-x86_64.zip) | 12.0 MiB | `other` |
+| [rio.dmg](https://github.com/raphamorim/rio/releases/download/v0.6.0/rio.dmg) | 18.2 MiB | `other` |
+| [rioterm-0.6.0-1.aarch64_wayland.rpm](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm-0.6.0-1.aarch64_wayland.rpm) | 13.5 MiB | `other` |
+| [rioterm-0.6.0-1.aarch64_x11.rpm](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm-0.6.0-1.aarch64_x11.rpm) | 10.8 MiB | `other` |
+| [rioterm-0.6.0-1.x86_64_wayland.rpm](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm-0.6.0-1.x86_64_wayland.rpm) | 11.4 MiB | `other` |
+| [rioterm-0.6.0-1.x86_64_x11.rpm](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm-0.6.0-1.x86_64_x11.rpm) | 11.2 MiB | `other` |
+| [rioterm_0.6.0_amd64_wayland.deb](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm_0.6.0_amd64_wayland.deb) | 10.9 MiB | `other` |
+| [rioterm_0.6.0_amd64_x11.deb](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm_0.6.0_amd64_x11.deb) | 10.8 MiB | `other` |
+| [rioterm_0.6.0_arm64_wayland.deb](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm_0.6.0_arm64_wayland.deb) | 13.2 MiB | `other` |
+| [rioterm_0.6.0_arm64_x11.deb](https://github.com/raphamorim/rio/releases/download/v0.6.0/rioterm_0.6.0_arm64_x11.deb) | 10.4 MiB | `other` |
 
 ## Improve this data
 
@@ -88,4 +85,4 @@ Install metadata for rio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:47Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:46:27Z._
